@@ -858,8 +858,36 @@ body {
    ============================================ */
 
 @media (max-width: 768px) {
+    /* Global overflow prevention */
+    html, body {
+        overflow-x: hidden;
+        max-width: 100%;
+        width: 100%;
+    }
+    
+    img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+    }
+    
+    section {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+    
+    .container {
+        padding: 0 var(--spacing-sm);
+        max-width: 100%;
+        width: 100%;
+        box-sizing: border-box;
+    }
+    
     .nav-container {
         padding: 0 var(--spacing-sm);
+        max-width: 100%;
+        box-sizing: border-box;
     }
     
     .brand-name {
@@ -935,6 +963,27 @@ body {
         padding: var(--spacing-lg) var(--spacing-sm);
         padding-top: 100px;
         min-height: auto;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+    
+    .hero-background {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+    
+    .hero-bg-image {
+        max-width: 100%;
+        height: auto;
+    }
+    
+    .hero-content {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        padding: 0 var(--spacing-sm);
     }
     
     .craft-grid {
@@ -944,14 +993,33 @@ body {
     
     .craft-image-wrapper {
         height: 300px;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+    
+    .craft-image {
+        max-width: 100%;
+        height: auto;
     }
     
     .collection-grid {
         grid-template-columns: 1fr;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
     }
     
     .collection-image-wrapper {
         height: 400px;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+    
+    .collection-image {
+        max-width: 100%;
+        height: auto;
     }
     
     .craftsmanship-content {
@@ -969,32 +1037,66 @@ body {
     .about-image-banner {
         height: 300px;
         margin-top: var(--spacing-md);
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+    
+    .about-image-banner img {
+        max-width: 100%;
+        height: auto;
     }
     
     .craftsmanship-text-column {
         max-width: 100%;
         padding: 0 var(--spacing-sm);
+        width: 100%;
+        box-sizing: border-box;
     }
     
     .craftsmanship-image-grid {
         grid-template-columns: 1fr;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
     }
     
     .craftsmanship-grid-item {
         height: 300px;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+    
+    .craftsmanship-grid-item img {
+        max-width: 100%;
+        height: auto;
     }
     
     .video-container {
         max-width: 100%;
+        width: 100%;
         margin: 0 var(--spacing-sm);
+        box-sizing: border-box;
     }
     
     .archives-grid {
         grid-template-columns: 1fr;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
     }
     
     .archives-grid-item {
         height: 300px;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+    
+    .archives-grid-item img {
+        max-width: 100%;
+        height: auto;
     }
     
     .cafe-hero-section {
@@ -1009,6 +1111,25 @@ body {
     
     .cafe-image-item {
         height: 300px;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+    
+    .cafe-image-item img {
+        max-width: 100%;
+        height: auto;
+    }
+    
+    .cafe-hero-image {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+    
+    .cafe-hero-image img {
+        max-width: 100%;
+        height: auto;
     }
     
     .menu-table {
@@ -1023,26 +1144,106 @@ body {
     .menu-table-wrapper {
         overflow-x: auto;
         -webkit-overflow-scrolling: touch;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+    
+    .menu-table {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        table-layout: fixed;
+    }
+    
+    .menu-table td {
+        word-wrap: break-word;
+        overflow-wrap: break-word;
     }
     
     .cafe-menu-container {
         grid-template-columns: 1fr;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        gap: var(--spacing-md);
+    }
+    
+    .menu-section {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
     }
     
     .shops-layout {
         grid-template-columns: 1fr;
+        gap: var(--spacing-md);
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
     }
     
     .shops-sidebar {
         position: static;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+    
+    .shops-content {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+    
+    .shop-image-wrapper {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+    
+    .shop-image {
+        max-width: 100%;
+        height: auto;
     }
     
     .contact-layout {
         grid-template-columns: 1fr;
+        gap: var(--spacing-md);
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
     }
     
     .contact-image-wrapper {
         min-height: 300px;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+    
+    .contact-image {
+        max-width: 100%;
+        height: auto;
+    }
+    
+    .contact-content {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+    
+    .contact-form-wrapper {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+    
+    .form-input,
+    .form-textarea {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
     }
     
     .footer-content {
@@ -1056,6 +1257,15 @@ body {
 }
 
 @media (max-width: 480px) {
+    /* Additional overflow prevention for small screens */
+    .container {
+        padding: 0 var(--spacing-xs);
+    }
+    
+    .nav-container {
+        padding: 0 var(--spacing-xs);
+    }
+    
     .hero-title {
         font-size: 2.5rem;
     }
@@ -1067,6 +1277,18 @@ body {
     .craft-title,
     .collection-name {
         font-size: 1.25rem;
+    }
+    
+    .shops-layout {
+        gap: var(--spacing-sm);
+    }
+    
+    .contact-layout {
+        gap: var(--spacing-sm);
+    }
+    
+    .cafe-menu-container {
+        gap: var(--spacing-sm);
     }
 }
 
